@@ -1,14 +1,5 @@
-Welcome to the wiki-testing wiki!
-
 <div align="center">
-	<br>
-	<a href="https://github.com/sindresorhus/css-in-readme-like-wat/blame/main/header.svg">
-		<picture>
-		  <source media="(min-width: 720px)" srcset="header.svg">
-		  <img src="https://raw.githubusercontent.com/sindresorhus/css-in-readme-like-wat/refs/heads/main/header.svg" width="800" height="400" alt="Click to see the source">
-		</picture>
-	</a>
-	<br>
+  <img src="https://raw.githubusercontent.com/sindresorhus/css-in-readme-like-wat/refs/heads/main/header-mobile.svg" width="800" height="400" alt="Click to see the source">
 </div>
 <br>
 <br>
